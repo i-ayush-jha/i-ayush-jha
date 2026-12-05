@@ -57,4 +57,4 @@ Multi-agent AI system for email and message categorization. Identifies whether i
 
 I'm looking for full-time AI/ML and Generative AI engineering roles starting 2027, and I'm happy to talk with founders building applied AI products.
 
-📫 [ayushkumaar.jha@gmail.com](mailto:ayushkumaar.jha@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/i-ayush-jha/) · 🧩 [LeetCode](https://leetcode.com/u/i-ayush-jha/)
+💼 [LinkedIn](https://www.linkedin.com/in/i-ayush-jha/) · 🧩 [LeetCode](https://leetcode.com/u/i-ayush-jha/)
